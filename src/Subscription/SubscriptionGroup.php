@@ -169,7 +169,7 @@ class SubscriptionGroup
             $authid    = $authenticationDetails->getAuthId();
         }
 
-        if ((!$msg->excludeMe() || $subscription->getSession() != $session)
+        if ((!$msg->excludeMe() || $subscription->getSession() !== $session)
             && !$msg->isExcluded($sessionId)
             && $msg->isWhiteListed($sessionId)
             && $msg->hasEligibleAuthrole($authroles)
